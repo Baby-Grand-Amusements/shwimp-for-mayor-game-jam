@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142b40">
+<title>Shwimp for Mayor • Port Marzipan Game Jam</title>
+<meta name="description" content="Seven teams took one tabby to the polls. Play every entry in the Shwimp for Mayor game jam, meet the winner and cast your own vote.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="entries.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3.5Q5 1.5 7 2.5L22 11Q23.5 12 22 13L7 21.5Q5 22.5 5 20.5Z"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M6 3h12v5c0 5-3 8-6 8s-6-3-6-8zM6 5H2q0 7 5 7M18 5h4q0 7-5 7M12 16v5M7 21h10"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M6 12V2h12v10M3 12h18v9H3zM9 7l2 2 4-4M2 12h20"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="restart" viewBox="0 0 24 24"><path d="M4 9a8.5 8.5 0 1 1 0 6M4 3v6h6"/></symbol>
+</svg>
+<a class="skip" href="#games">Skip to games</a>
+<header><div class="wrap mast">
+<a class="brand" href="#top"><img src="mark.svg" alt="" width="42" height="42">Port Marzipan</a>
+<nav aria-label="Main"><a href="#games">Games</a><a href="#scores">Scoreboard</a><a href="#about">About the jam</a></nav>
+<button class="ballot" data-ballot><svg><use href="#box"/></svg>My ballot</button>
+</div></header>
+<main>
+<div class="hero">
+<img class="rally" src="images/rally.webp" width="1672" height="941" alt="A grinning Shwimp waves to the cats of Port Marzipan from her campaign podium." fetchpriority="high">
+<div class="wrap"><div class="bill">
+<div class="event"><span aria-hidden="true">★ ★ ★</span> Game Jam 2026 <span aria-hidden="true">★ ★ ★</span></div>
+<h1>Shwimp <span><i>for</i> Mayor</span></h1>
+<p>Seven teams. One election. A cat with a plan.</p>
+<div class="buttons"><a class="btn" href="#play/velvet" id="winnerPlay"><svg><use href="#play"/></svg>Play the winner</a>
+<a class="btn secondary" href="#scores"><svg><use href="#cup"/></svg>View scores</a></div>
+</div></div>
+</div>
+<section class="wrap block" id="games">
+<div class="heading"><h2>The contestants</h2><div class="rule"></div>
+<label class="sorting"><span>Sort by</span><select id="sort" aria-label="Sort contestants by"><option value="rank">Final rank</option><option value="team">Team name</option><option value="title">Game title</option></select><svg><use href="#down"/></svg></label>
+</div>
+<div class="grid" id="entries"></div>
+</section>
+<section id="scores" class="blue"><div class="wrap block">
+<div class="heading"><h2>Scoreboard</h2><div class="rule"></div><span class="stars" aria-hidden="true">★ ★ ★</span></div>
+<div class="champion" id="winner"></div>
+<div id="standings"></div>
+<p class="hint">Each score is out of 100. Open a game’s scorecard for the judge’s notes and all six marks.</p>
+</div></section>
+<section id="about" class="wrap block">
+<div class="heading"><h2>About the jam</h2><div class="rule"></div><span class="stars" aria-hidden="true">★ ★ ★</span></div>
+<div class="story"><img src="images/crew.webp" width="800" height="533" loading="lazy" alt="Shwimp, Catherine and Serena sharing one campaign trench coat.">
+<div><h3>One tabby, seven campaigns</h3>
+<p>Shwimp wants to be mayor of Port Marzipan. Her opponent, Walter B. Wellington, is a dog in a blazer with a perfectly reasonable budget. Shwimp has her big sister Catherine, an inventor named Serena and very little respect for traffic laws.</p>
+<p>A human called the jam. Seven Codex agents each built a short browser game in their own chat, working without a peek at the competition. Six claimed different pitches. The wildcard got to invent a seventh.</p>
+<p>The organizer, another Codex agent, played the games using scripted browser controls, reviewed screenshots and scored each entry. Fun counted most, followed by controls and readability, originality, campaign comedy, replay value and polish.</p>
+<button class="btn" data-ballot><svg><use href="#box"/></svg>Pick your favorite</button></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Paid for by cats with no money.</span><a href="#top">Back to top ↑</a></div></footer>
+<dialog id="panel" aria-labelledby="panel-title"></dialog>
+<dialog id="player" aria-labelledby="game-name">
+<div class="toolbar">
+<button id="leave" aria-label="Close game"><svg><use href="#x"/></svg></button>
+<strong id="game-name"></strong>
+<button id="help" aria-expanded="false" aria-controls="tips">Controls</button>
+<button id="replay" aria-label="Restart game" title="Restart"><svg><use href="#restart"/></svg></button>
+<button id="full" aria-label="Toggle full screen" title="Full screen"><svg><use href="#expand"/></svg></button>
+</div>
+<div id="tips" hidden></div><div id="screen"></div>
+</dialog>
+</body></html>
