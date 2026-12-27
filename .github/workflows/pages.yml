@@ -23,7 +23,7 @@ jobs:
       - name: Stage the site and seven games
         run: |
           mkdir _site
-          cp index.html site.js entries.js style.css mark.svg _site/
+          cp index.html site.js entries.js style.css mark.svg LICENSE NOTICE.md _site/
           cp -R fonts images _site/
           for team in Velvet Tuba Toaster Wildcard Marmalade Pickle Sardine; do
             install -D -m 644 "games/$team/index.html" "_site/games/$team/index.html"
