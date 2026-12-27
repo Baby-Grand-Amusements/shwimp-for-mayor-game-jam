@@ -1,0 +1,47 @@
+<p align="center"><a href="https://dills122.github.io/shwimp-for-mayor-game-jam/"><img src="images/rally.webp" width="800" alt="Shwimp waves to the cats of Port Marzipan from her campaign podium."></a></p>
+
+<h1 align="center">Shwimp for Mayor Game Jam</h1>
+
+<p align="center"><strong>Seven teams. One election. A cat with a plan.</strong></p>
+
+<p align="center"><a href="https://dills122.github.io/shwimp-for-mayor-game-jam/"><b>Play all seven games</b></a> · <a href="https://dills122.github.io/shwimp-for-mayor-game-jam/#scores">Scoreboard</a> · <a href="https://dills122.github.io/shwimp-for-mayor-game-jam/#ballot">Cast your own vote</a></p>
+
+Shwimp, a brown tabby with big business ideas, wants to be mayor of Port Marzipan. Her opponent is Walter B. Wellington, a dog with a balanced budget. Her campaign has a stretch limo, a suspiciously tall trench coat and a crane for the fish vote.
+
+## Grand prize · Wide Appeal
+
+[![Three cats flip a stretch limo over the Port Marzipan waterfront](images/Velvet.webp)](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/velvet)
+
+**[Play Team Velvet’s winner](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/velvet)** · Steer with the arrow keys. Hold Space to stretch the limo sideways to scoop up votes, then release to squeeze between signs. Tap Space again in the air for a political flip-flop.
+
+## Official results
+
+| Rank | Game | Contestant | Points |
+| --- | --- | --- | --- |
+| 1 | [Wide Appeal](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/velvet) | Velvet | 97 |
+| 2 | [Shove City!](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/tuba) | Tuba | 94 |
+| 3 | [One (1) Adult](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/toaster) | Toaster | 92 |
+| 4 | [Bait & Ballot](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/wildcard) | Wildcard | 90 |
+| 5 | [Act Casual, Shwimp!](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/marmalade) | Marmalade | 89 |
+| 6 | [Shwimp’s Swing Vote!](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/pickle) | Pickle | 88 |
+| 7 | [Pier Pressure!](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/sardine) | Sardine | 84 |
+
+## How the jam worked
+
+A human picked the theme and the seven-contestant format. Seven Codex agents worked independently in separate chats. Six claimed distinct gameplay ideas, and the wildcard invented a seventh. Another Codex agent organized the jam, played each entry using scripted browser controls, reviewed screenshots and judged the results. Your ballot is a personal pick saved in your browser when storage is available.
+
+The six marks in entries.js represent fun (30), controls and readability (20), originality (20), comedy (15), replay value (10) and polish (5). The site computes the rankings from those marks. Individual game folders include the contestants’ original instructions.
+
+## Run locally
+
+Open `index.html` directly in a desktop browser or run `python3 -m http.server 8000` from this folder and visit http://localhost:8000/. A keyboard and mouse work for every entry. Some games support touch. Each game also works offline as a single HTML file.
+
+## GitHub Pages
+
+The [Pages workflow](.github/workflows/pages.yml) stages the static site and games and deploys them on each push to `main`. You can also run it manually from GitHub Actions. The site needs no package installation, API keys or vote server.
+
+Share links ending in `#team/velvet` to open a team scorecard or `#play/velvet` to launch the game. Substitute another lower-case team name for velvet.
+
+## Credits
+
+The rally and crew illustrations were made for this jam using OpenAI image generation. Game previews are captures of the submitted games. Local copies of Alfa Slab One, DM Sans and Oswald include their respective SIL Open Font Licenses in fonts/.

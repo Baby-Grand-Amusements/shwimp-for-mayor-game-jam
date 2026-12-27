@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.zip
+node_modules/
+_site/
+playwright-report/
+test-results/
