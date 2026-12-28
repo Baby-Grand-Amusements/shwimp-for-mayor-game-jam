@@ -9,4 +9,6 @@ Shwimp has 45 seconds to finish with more votes than Walter B. Wellington. Steer
 - **P** pauses or resumes. **R** restarts. **Esc** returns to the title from pause or results.
 - **H** switches Normal and Expert on the title or results screen. **M** toggles sound effects.
 
-Designed for a keyboard in landscape. You can also drag to steer and use a second finger or right-click to swing. Tap the clock to pause. The parade graphic caps at 15 marchers per team. The scoreboard counts every vote. Best scores last until you close or refresh the page.
+Designed for a keyboard in landscape. You can also drag to steer and use a second finger or right-click to swing. Tap the clock to pause. The parade graphic caps at 15 marchers per team. The scoreboard counts every vote. The session best lasts until you close or refresh the page.
+
+After a round, win or lose, add your name to put your votes on the board. Normal and Expert have a board each, and both stay in your browser.
