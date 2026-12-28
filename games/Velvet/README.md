@@ -18,4 +18,6 @@ Double-click **index.html** to play offline in a modern browser. Shwimp handles 
 
 Gold checks earn votes. A clean squeeze between signs adds 3. Hitting a sign costs 8. Teal ramps launch the limo and double pickups while airborne. The route changes each run.
 
+After a run, give a name to put your votes on the scoreboard. It stays in your browser, so it works offline too.
+
 On a touchscreen, play in landscape and use the arrows and **WIDE** together. Keyboard is recommended. Best scores persist only if the browser allows local file storage.
