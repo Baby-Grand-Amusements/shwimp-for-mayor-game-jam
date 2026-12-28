@@ -11,4 +11,4 @@ Walter B. Wellington has eight votes. Win **nine votes in 45 seconds** at the Po
 
 For a higher score, finish fast and keep your record clean. Try nudging a ball of yarn when the press gets too close.
 
-Keyboard required. The game pauses when its window loses focus. Best scores last until you close or reload the page.
+Keyboard required. The game pauses when its window loses focus. After a win, add your name to put the score on that shift's board. Scores stay in your browser.
