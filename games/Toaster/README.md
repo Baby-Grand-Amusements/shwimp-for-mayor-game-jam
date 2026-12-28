@@ -12,4 +12,4 @@ Double-click **index.html** in a modern browser. Everything runs offline.
 - **P / Esc** pauses. **R** restarts. **M** toggles sound.
 - **N** switches between day and a tougher night race at the title or results screen.
 
-The route shuffles after the opening stretch. Best times are separate for day and night. Some browsers forget local scores when opening files directly. A keyboard is recommended. On touchscreens, play in landscape and hold or tap the controls along the bottom.
+The route shuffles after the opening stretch. Best times are separate for day and night. After a win, add your name to put the time on that race's board, which stays in your browser. Some browsers forget local scores when opening files directly. A keyboard is recommended. On touchscreens, play in landscape and hold or tap the controls along the bottom.
