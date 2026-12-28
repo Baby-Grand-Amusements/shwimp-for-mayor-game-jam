@@ -13,4 +13,6 @@ Double-click **index.html** in a modern browser. No server or internet needed.
 
 Gold fish are one vote each. Crowns are worth three. Bring up 5 votes in one dive for double or 10 for triple. Red puffers flip your unbanked fish to Walter at face value.
 
-Landscape works best. The record lasts until you reload or close the tab.
+Win or lose, add your name after a round to put your votes on the scoreboard. The scoreboard and your record stay in your browser.
+
+Landscape works best.
