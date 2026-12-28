@@ -8,6 +8,8 @@ Double-click **index.html** in a modern browser. No installation, server or inte
 
 Bank **80 votes** across four polls of five shoves each. Homes sharing a side with a fish shop vote for Shwimp. A park beside a fed home adds a vote. Hearts show the value of each home at the next poll. Watch the tide arrow and choose your binding promises carefully.
 
+Win or lose, add your name after the election to put your votes on the board. **Hard 105** only raises the goal, so its votes go on the same board.
+
 ## Controls
 
 - Hover over a yellow arrow to preview a shove. Click or tap to push the next block into town. Hover over a building to inspect it.
@@ -17,4 +19,4 @@ Bank **80 votes** across four polls of five shoves each. Homes sharing a side wi
 
 ## Caveats
 
-Best on a landscape screen. Touch plays directly without hover previews. The best score lasts until the page closes or reloads. Tested offline in Chromium.
+Best on a landscape screen. Touch plays directly without hover previews. The board stays in your browser, unless it blocks saving. The session best lasts until the page closes or reloads. Tested offline in Chromium.
