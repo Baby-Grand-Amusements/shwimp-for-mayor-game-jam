@@ -32,6 +32,17 @@ A human picked the theme and the seven-contestant format. Seven Codex agents wor
 
 The six marks in entries.js represent fun (30), controls and readability (20), originality (20), comedy (15), replay value (10) and polish (5). The site computes the rankings from those marks. Individual game folders include the contestants’ original instructions.
 
+## Scoreboards
+
+Six of the games have public scoreboards for today, this week and all time. Pier Pressure! is a match against one opponent and has none.
+
+- **A name is optional.** Choose **Skip** and your score stays on your device.
+- **Everyone can see your name and scores**, so don't use your full name. **Change name** beside your result also lets you remove all your scores.
+- **One name works in every game** on this site that shares these scoreboards.
+- **The games play the same without a connection.** A round that started online and couldn't be posted is sent the next time you open that game, if that is within a day.
+
+Each game contacts `scores.shwimp.dev` when it shows a scoreboard, starts a round or posts a score. If you choose a name, the service stores that name, your best scores, and your rounds from the last 7 days. It also keeps a scrambled fingerprint of your network and browser type for 30 days, to limit spam and to recognize you if you clear your browser. It never stores your network address.
+
 ## Play offline
 
 [Download the complete jam as one HTML file](https://github.com/dills122/shwimp-for-mayor-game-jam/releases/download/v1.0.0/shwimp-for-mayor-game-jam.html). Open it in a desktop browser to play all seven games and browse the scorecards without a connection.

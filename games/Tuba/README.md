@@ -2,7 +2,7 @@
 
 Mayor Shwimp put every building in Port Marzipan on wheels. Now she has four polls to prove it was a good idea.
 
-Double-click **index.html** in a modern browser. No installation, server or internet connection is needed.
+Double-click **index.html** in a modern browser. There is nothing to install, and only the scoreboard needs an internet connection.
 
 ## Win re-election
 
@@ -19,4 +19,4 @@ Win or lose, add your name after the election to put your votes on the board. **
 
 ## Caveats
 
-Best on a landscape screen. Touch plays directly without hover previews. The board stays in your browser, unless it blocks saving. The session best lasts until the page closes or reloads. Tested offline in Chromium.
+Best on a landscape screen. Touch plays directly without hover previews. Add your name after an election to put your votes on the [public scoreboard](../../README.md#scoreboards), where everyone can see it. The session best lasts until the page closes or reloads. Tested offline in Chromium.
