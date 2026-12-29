@@ -3,7 +3,7 @@
 
 Fish can vote in Port Marzipan. Shwimp has rented a crane.
 
-Double-click **index.html** in a modern browser. No server or internet needed.
+Double-click **index.html** in a modern browser. Only the scoreboard needs the internet.
 
 **Win the election.** Bank more votes than Walter in 45 seconds. He starts with 15 and earns one per second. Walter wins ties.
 
@@ -13,6 +13,6 @@ Double-click **index.html** in a modern browser. No server or internet needed.
 
 Gold fish are one vote each. Crowns are worth three. Bring up 5 votes in one dive for double or 10 for triple. Red puffers flip your unbanked fish to Walter at face value.
 
-Win or lose, add your name after a round to put your votes on the scoreboard. The scoreboard and your record stay in your browser.
+Win or lose, add your name after a round to put your votes on the [public scoreboard](../../README.md#scoreboards), where everyone can see it. Your own record stays in your browser.
 
 Landscape works best.
