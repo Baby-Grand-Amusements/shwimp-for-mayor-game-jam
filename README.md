@@ -1,30 +1,30 @@
-<p align="center"><a href="https://dills122.github.io/shwimp-for-mayor-game-jam/"><img src="images/rally.webp" width="800" alt="Shwimp waves to the cats of Port Marzipan from her campaign podium."></a></p>
+<p align="center"><a href="https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/"><img src="images/rally.webp" width="800" alt="Shwimp waves to the cats of Port Marzipan from her campaign podium."></a></p>
 
 <h1 align="center">Shwimp for Mayor Game Jam</h1>
 
 <p align="center"><strong>Seven teams. One election. A cat with a plan.</strong></p>
 
-<p align="center"><a href="https://dills122.github.io/shwimp-for-mayor-game-jam/"><b>Play all seven games</b></a> · <a href="https://dills122.github.io/shwimp-for-mayor-game-jam/#scores">Scoreboard</a> · <a href="https://dills122.github.io/shwimp-for-mayor-game-jam/#ballot">Cast your own vote</a></p>
+<p align="center"><a href="https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/"><b>Play all seven games</b></a> · <a href="https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#scores">Scoreboard</a> · <a href="https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#ballot">Cast your own vote</a></p>
 
 Shwimp, a brown tabby with big business ideas, wants to be mayor of Port Marzipan. Her opponent is Walter B. Wellington, a dog with a balanced budget. Her campaign has a stretch limo, a suspiciously tall trench coat and a crane for the fish vote.
 
 ## Grand prize · Wide Appeal
 
-[![Three cats flip a stretch limo over the Port Marzipan waterfront](images/Velvet.webp)](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/velvet)
+[![Three cats flip a stretch limo over the Port Marzipan waterfront](images/Velvet.webp)](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/velvet)
 
-**[Play Team Velvet’s winner](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/velvet)** · Steer with the arrow keys. Hold Space to stretch the limo sideways to scoop up votes, then release to squeeze between signs. Tap Space again in the air for a political flip-flop.
+**[Play Team Velvet’s winner](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/velvet)** · Steer with the arrow keys. Hold Space to stretch the limo sideways to scoop up votes, then release to squeeze between signs. Tap Space again in the air for a political flip-flop.
 
 ## Official results
 
 | Rank | Game | Contestant | Points |
 | --- | --- | --- | --- |
-| 1 | [Wide Appeal](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/velvet) | Velvet | 97 |
-| 2 | [Shove City!](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/tuba) | Tuba | 94 |
-| 3 | [One (1) Adult](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/toaster) | Toaster | 92 |
-| 4 | [Bait & Ballot](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/wildcard) | Wildcard | 90 |
-| 5 | [Act Casual, Shwimp!](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/marmalade) | Marmalade | 89 |
-| 6 | [Shwimp’s Swing Vote!](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/pickle) | Pickle | 88 |
-| 7 | [Pier Pressure!](https://dills122.github.io/shwimp-for-mayor-game-jam/#play/sardine) | Sardine | 84 |
+| 1 | [Wide Appeal](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/velvet) | Velvet | 97 |
+| 2 | [Shove City!](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/tuba) | Tuba | 94 |
+| 3 | [One (1) Adult](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/toaster) | Toaster | 92 |
+| 4 | [Bait & Ballot](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/wildcard) | Wildcard | 90 |
+| 5 | [Act Casual, Shwimp!](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/marmalade) | Marmalade | 89 |
+| 6 | [Shwimp’s Swing Vote!](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/pickle) | Pickle | 88 |
+| 7 | [Pier Pressure!](https://baby-grand-amusements.github.io/shwimp-for-mayor-game-jam/#play/sardine) | Sardine | 84 |
 
 ## How the jam worked
 
